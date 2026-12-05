@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>童夢製造所節慶關卡｜T-Hotel 萬聖節與聖誕節集章活動（提案示範頁）</title>
+<meta name="description" content="T-Hotel 童夢製造所的節慶關卡：萬聖節「T-Hotel の怪奇冒險記」與聖誕節「T-Hotel 聖誕夢工廠」各有 3 個關卡，地點在迎賓大廳、一樓拍拍咖啡、樂蘊附屬休憩區，集滿 3 個章可以兌換獎勵。本頁是提案示範頁，活動尚未舉辦。">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://chhsiehncyu.github.io/dream-factory-demo/game.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="童夢製造所節慶關卡｜T-Hotel 萬聖節與聖誕節集章活動（提案示範頁）">
+<meta property="og:description" content="T-Hotel 童夢製造所的節慶關卡：萬聖節「T-Hotel の怪奇冒險記」與聖誕節「T-Hotel 聖誕夢工廠」各有 3 個關卡，地點在迎賓大廳、一樓拍拍咖啡、樂蘊附屬休憩區，集滿 3 個章可以兌換獎勵。本頁是提案示範頁，活動尚未舉辦。">
+<meta property="og:url" content="https://chhsiehncyu.github.io/dream-factory-demo/game.html">
+<meta property="og:image" content="https://chhsiehncyu.github.io/dream-factory-demo/og.png">
+<meta name="theme-color" content="#FDFCF6">
+<link rel="preload" href="iansui-subset.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* 童夢製造所示範頁。配色與手繪風格取自提案簡報：米白底、黃、藍，價格用紅字。 */
+@font-face{
+  font-family:"Iansui";
+  src:url("iansui-subset.woff2") format("woff2");
+  font-display:swap;
+}
+@font-face{font-family:"Iansui";src:url("data:font/woff2;base64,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") format("woff2");unicode-range:U+4F4F,U+5361,U+5B50,U+5B69,U+5BBF,U+5E6B,U+60F3,U+6176,U+65E5,U+73A9,U+751F,U+8207,U+8FA6;font-display:swap}
+:root{
+  --paper:#FDFCF6; --paper-2:#F3F1E6; --card:#FFFFFF;
+  --ink:#1E1E1E; --ink-2:#5A564D;
+  --sun:#F6D25A; --sun-soft:#FBEDB4;
+  --sky:#27A9EE; --sky-deep:#1E5AA2; --sky-soft:#D5E9FB;
+  --mint:#72DEC0; --mint-soft:#D3F3E9;
+  --tang:#FCA25A; --price:#B4301E; --pine:#6C9660;
+  --hand:"Iansui","PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  --sans:"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei","Heiti TC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r-a:18px 22px 16px 24px / 22px 16px 24px 18px;
+  --r-b:12px 16px 11px 15px / 15px 11px 16px 12px;
+  --bd:2px solid var(--ink);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.8 var(--sans);overflow-wrap:anywhere}
+img,svg{max-width:100%;display:block}
+h1,h2,h3,h4,h5,p,ul,ol,dl,dd,figure,table{margin:0}
+h1,h2{text-wrap:balance}
+h3,h4,p,li,dd,td{text-wrap:pretty}
+ul,ol{padding:0;list-style:none}
+a{color:var(--sky-deep);text-underline-offset:.18em}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--sky-deep);outline-offset:3px;border-radius:6px}
+.hand{font-family:var(--hand);font-weight:400}
+.nb{display:inline-block}
+.nw{white-space:nowrap}  /* 標題只在這些片段之間換行，不會把詞拆開 */
+.wrap{width:min(100% - 2.5rem,68rem);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.5rem 1rem;z-index:20}
+.skip:focus{left:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* ---------- 示範頁聲明 ---------- */
+.demo-strip{background:var(--sun-soft);border-bottom:var(--bd);font-size:.9rem;line-height:1.6}
+.demo-strip p{padding:.6rem 0}
+.demo-strip strong{display:inline-block;margin-right:.6em;padding:.05em .55em;border:1.5px solid var(--ink);border-radius:6px;background:var(--card);transform:rotate(-2deg)}
+
+/* ---------- 頁首 ---------- */
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1rem}
+.wordmark{display:flex;align-items:baseline;gap:.6rem;color:var(--ink);text-decoration:none}
+.wordmark-brand{font:400 1.7rem/1 var(--hand)}
+.wordmark-hotel{font-size:.85rem;font-weight:700;color:var(--ink-2)}
+.site-nav{display:none}
+.site-nav ul{display:flex;gap:1.5rem}
+.site-nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.95rem;padding:.4rem 0;border-bottom:3px solid transparent}
+.site-nav a:hover{border-bottom-color:var(--sun)}
+@media (min-width:60rem){.site-nav{display:block}}
+
+/* ---------- 按鈕 ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.55em 1.3em;border:var(--bd);border-radius:var(--r-b);background:var(--card);color:var(--ink);font:700 1rem/1.3 var(--sans);text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--sun-soft)}
+.btn-primary{background:var(--sun)}
+.btn-primary:hover{background:#F1C63B}
+.btn-small{min-height:40px;font-size:.92rem;padding:.4em 1em}
+
+/* ---------- 主視覺 ---------- */
+.hero{padding-block:1.5rem 3.5rem}
+.hero-grid{display:grid;gap:1.5rem}
+.hero h1{display:grid;gap:.6rem}
+.h1-brand{font:400 clamp(3.4rem,17vw,6.4rem)/1.02 var(--hand);letter-spacing:.01em}
+.h1-sub{font:700 clamp(1.15rem,4.4vw,1.6rem)/1.4 var(--sans)}
+.hero-lead{margin-top:1.1rem;max-width:36em}
+.hero-art{order:-1;max-width:30rem;margin-inline:auto;width:100%}
+.ticket{display:grid;grid-template-columns:repeat(3,1fr);margin-top:1.5rem;border:var(--bd);border-radius:var(--r-b);background:var(--card);max-width:30rem}
+.ticket div{padding:.7rem .5rem;text-align:center}
+.ticket div+div{border-left:2px dashed var(--ink)}
+.ticket dt{font-size:.8rem;font-weight:700;color:var(--ink-2)}
+.ticket dd{font:400 clamp(1.1rem,5.4vw,1.55rem)/1.3 var(--hand);white-space:nowrap}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+@media (min-width:60rem){
+  .hero{padding-block:2rem 5rem}
+  .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:3rem}
+  .hero-art{order:0;max-width:none}
+}
+@media (prefers-reduced-motion:no-preference){
+  .art-hero .plane{animation:fly 1.6s cubic-bezier(.2,.7,.2,1) both}
+  .art-hero .trail{stroke-dashoffset:0;animation:trail 1.6s ease-out both}
+  @keyframes fly{from{transform:translate(180px,150px) rotate(-18deg);opacity:0}to{transform:translate(388px,20px) rotate(8deg);opacity:1}}
+  @keyframes trail{from{opacity:0}60%{opacity:0}to{opacity:1}}
+}
+
+/* ---------- 區塊共用 ---------- */
+.sec{padding-block:clamp(3rem,9vw,5.5rem)}
+.sec-alt{background:var(--paper-2)}
+.sec-head{margin-bottom:2rem;max-width:40em}
+.sec-head h2{font:400 clamp(1.85rem,6.4vw,2.7rem)/1.25 var(--hand)}
+.sec-head .squiggle{width:8.5rem;margin-top:.5rem}
+.sec-head p{margin-top:1rem}
+.note{font-size:.9rem;color:var(--ink-2)}
+.tag{display:inline-block;padding:.05em .6em;border:1.5px solid var(--ink);border-radius:999px;background:var(--sun-soft);font-size:.78rem;font-weight:700;line-height:1.6;white-space:nowrap;vertical-align:.1em}
+.tag-demo{background:var(--sky-soft)}
+
+/* ---------- 方案 ---------- */
+.plans{display:grid;gap:1.25rem}
+@media (min-width:60rem){.plans{grid-template-columns:repeat(3,1fr)}}
+.plan{display:flex;flex-direction:column;border:var(--bd);border-radius:var(--r-a);background:var(--card);overflow:hidden}
+.plan-top{display:flex;align-items:center;gap:.8rem;padding:.9rem 1.1rem;border-bottom:2px dashed var(--ink)}
+.plan[data-plan="A"] .plan-top{background:var(--sun)}
+.plan[data-plan="B"] .plan-top{background:var(--sky-soft)}
+.plan[data-plan="C"] .plan-top{background:var(--mint-soft)}
+.plan-letter{font:400 3.4rem/1 var(--hand);min-width:1.1em}
+.plan-top h3{font-size:1.2rem;line-height:1.35;flex:1}
+.plan-top h3 small{display:block;font-size:.82rem;font-weight:700;color:var(--ink-2)}
+.plan-top .art-spot{width:3.4rem;flex:none}
+.plan-body{flex:1;display:flex;flex-direction:column;padding:1.1rem 1.2rem 1.3rem}
+.price{display:flex;align-items:baseline;gap:.4rem;flex-wrap:wrap}
+.price b{font-size:2.3rem;line-height:1.1;color:var(--price);font-weight:800;letter-spacing:-.01em}
+.price span{font-weight:700}
+.plan-note{margin-top:.3rem;font-size:.92rem;color:var(--ink-2)}
+.plan-for{margin-top:.9rem;font-weight:700}
+.plan ul{margin-top:.8rem;display:grid;gap:.45rem}
+.plan li{display:grid;grid-template-columns:1.25rem 1fr;gap:.5rem;line-height:1.6}
+.plan li .tick{width:1.15rem;margin-top:.3rem}
+.plan ul{margin-bottom:1.2rem}
+.plan .btn{margin-top:auto;width:100%}
+
+/* ---------- 表格 ---------- */
+.table-wrap{overflow-x:auto;border:var(--bd);border-radius:var(--r-b);background:var(--card)}
+.table-wrap:focus-visible{outline:3px solid var(--sky-deep);outline-offset:3px}
+table{border-collapse:collapse;width:100%;font-size:.95rem;line-height:1.6}
+caption{caption-side:top;text-align:left;font-weight:700;padding:.8rem 1rem;border-bottom:2px dashed var(--ink);background:var(--paper-2)}
+th,td{padding:.7rem 1rem;text-align:left;vertical-align:top;border-bottom:1px solid #DDD9C8}
+thead th{font-size:.85rem;color:var(--ink-2);white-space:nowrap}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+tbody th{font-weight:700;white-space:nowrap}
+td.num{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+td.num small{display:block;font-weight:400;font-size:.85rem;color:var(--ink-2)}
+.ex td:nth-child(2){min-width:11.5rem}
+.tables{display:grid;gap:1.5rem}
+@media (min-width:60rem){.tables{grid-template-columns:1fr 1fr;align-items:start}.tables .span2{grid-column:1/-1}}
+/* 手機版：表格改成一列一張卡片，欄名寫在每一格前面；HTML 仍然是完整的表格 */
+@media (max-width:43.99rem){
+  .stack thead,.pair thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .stack tr,.pair tr{display:block;padding:.85rem 1rem;border-bottom:1px solid #DDD9C8}
+  .stack tbody tr:last-child,.pair tbody tr:last-child{border-bottom:0}
+  .stack th,.stack td,.pair th,.pair td{display:block;padding:0;border:0;white-space:normal}
+  .stack tbody th{font-size:1.05rem;margin-bottom:.35rem}
+  .stack td{display:grid;grid-template-columns:5.6rem 1fr;gap:.6rem;padding:.2rem 0}
+  .stack td::before{content:attr(data-label);font-size:.85rem;font-weight:700;color:var(--ink-2)}
+  .stack td.num{white-space:normal}
+  .pair tr{display:grid;grid-template-columns:1fr auto;gap:0 .8rem;align-items:center}
+  .pair tbody th{grid-column:1;font-size:.8rem;color:var(--ink-2)}
+  .pair td:nth-child(2){grid-column:1}
+  .pair td.num{grid-column:2;grid-row:1 / span 2}
+}
+@media (min-width:44rem){.rules-min{min-width:40rem}}
+
+/* ---------- 試算 ---------- */
+.calc-grid{display:grid;gap:1.5rem}
+@media (min-width:60rem){.calc-grid{grid-template-columns:1.1fr .9fr;align-items:start;gap:2.5rem}}
+fieldset{border:0;padding:0;margin:0 0 1.6rem;min-width:0}
+legend{padding:0;font-weight:800;font-size:1.05rem;margin-bottom:.7rem}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+.seg label,.opt{position:relative;display:block;border:var(--bd);border-radius:var(--r-b);background:var(--card);cursor:pointer}
+.seg label{padding:.6rem .4rem;text-align:center;font-weight:700;line-height:1.4}
+.seg small{display:block;font-weight:400;font-size:.8rem;color:var(--ink-2)}
+.seg input,.opt input[type=checkbox],.opt input[type=radio]{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg label:has(input:checked){background:var(--sun)}
+.seg label:has(input:focus-visible),.opt:has(input:focus-visible){outline:3px solid var(--sky-deep);outline-offset:3px}
+.stepper{display:inline-flex;align-items:center;border:var(--bd);border-radius:var(--r-b);background:var(--card);overflow:hidden}
+.stepper button{width:48px;height:48px;border:0;background:var(--card);font:700 1.4rem/1 var(--sans);cursor:pointer;color:var(--ink)}
+.stepper button:hover{background:var(--sun-soft)}
+.stepper output{min-width:4.5rem;text-align:center;font-weight:800;font-size:1.2rem}
+.opts{display:grid;gap:.5rem}
+.opt{display:grid;grid-template-columns:1.5rem 1fr auto;gap:.6rem;align-items:center;padding:.6rem .8rem;line-height:1.5}
+.opt .box{width:1.35rem;height:1.35rem;border:var(--bd);border-radius:5px;background:var(--card);display:grid;place-items:center}
+.opt .box svg{width:1rem;opacity:0}
+.opt:has(input:checked){background:var(--sky-soft)}
+.opt:has(input:checked) .box svg{opacity:1}
+.opt .amt{font-weight:700;white-space:nowrap;font-size:.92rem}
+.opt-qty{display:flex;align-items:center;gap:.5rem;margin:.1rem 0 .3rem 2.3rem;font-size:.92rem}
+.opt-qty select{min-height:40px;padding:.2rem .5rem;border:var(--bd);border-radius:8px;background:var(--card);font:inherit}
+[hidden]{display:none!important}
+.slip{border:var(--bd);background:var(--card);border-radius:6px;position:relative}
+.slip::before,.slip::after{content:"";position:absolute;top:3.35rem;width:16px;height:16px;border:var(--bd);border-radius:50%;background:var(--paper-2)}
+.slip::before{left:-9px}.slip::after{right:-9px}
+.slip-head{display:flex;justify-content:space-between;align-items:baseline;padding:.8rem 1.2rem;border-bottom:2px dashed var(--ink)}
+.slip-head h3{font:400 1.5rem/1.3 var(--hand)}
+.slip-body{padding:1rem 1.2rem 1.2rem}
+.slip-lines{display:grid;gap:.5rem}
+.slip-lines li{display:flex;justify-content:space-between;gap:1rem;line-height:1.5}
+.slip-lines li span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700}
+.slip-total{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-top:1rem;padding-top:1rem;border-top:var(--bd);font-weight:800}
+.slip-total output{font-size:1.75rem;line-height:1.2;color:var(--price)}
+.slip-notes{margin-top:.8rem;display:grid;gap:.3rem;font-size:.88rem;color:var(--ink-2)}
+.slip .btn{margin-top:1.1rem;width:100%}
+
+/* ---------- 主題房與護照 ---------- */
+.room-grid{display:grid;gap:2rem}
+@media (min-width:60rem){.room-grid{grid-template-columns:1fr 1fr;align-items:center;gap:3rem}}
+.points{display:grid;gap:1.2rem}
+.points h3{font-size:1.1rem}
+.points li{padding-left:1rem;border-left:5px solid var(--sun)}
+.points li:nth-child(2){border-left-color:var(--sky)}
+.points li:nth-child(3){border-left-color:var(--mint)}
+.art-passport{max-width:26rem;margin-inline:auto;width:100%}
+
+/* ---------- 節慶活動 ---------- */
+.fest{margin-top:3rem}
+.fest:first-of-type{margin-top:0}
+.fest-head{display:flex;align-items:center;gap:1rem;margin-bottom:.6rem}
+.fest-head .art-spot{width:4rem;flex:none}
+.fest-head h2,.fest-head h3{font:400 clamp(1.5rem,5.4vw,2.1rem)/1.3 var(--hand)}
+.fest-head small{display:block;font:700 .85rem/1.4 var(--sans);color:var(--ink-2)}
+.cps{display:grid;gap:1.25rem;margin-top:1.5rem}
+.cp{border:var(--bd);border-radius:var(--r-a);background:var(--card);overflow:hidden;display:grid}
+.cp figure{position:relative;border-bottom:var(--bd)}
+.cp img{width:100%;aspect-ratio:3/2;object-fit:cover;height:auto}
+.cp figcaption{position:absolute;right:.5rem;bottom:.5rem;padding:.1rem .5rem;border-radius:6px;background:rgba(255,255,255,.88);font-size:.72rem;font-weight:700}
+.cp-body{padding:1.1rem 1.2rem 1.3rem}
+.cp-title{display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:center}
+.stamp{width:3.4rem;height:3.4rem;border:3px solid var(--price);border-radius:50%;display:grid;place-items:center;color:var(--price);font:400 1.9rem/1 var(--hand);transform:rotate(-9deg);box-shadow:inset 0 0 0 3px var(--card),inset 0 0 0 4.5px var(--price)}
+.cp-title h3,.cp-title h4{font-size:1.2rem;line-height:1.4}
+.cp-title h3 small,.cp-title h4 small{display:block;font-size:.85rem;color:var(--ink-2);font-weight:700}
+.cp ol{margin-top:.9rem;display:grid;gap:.4rem;counter-reset:s}
+.cp ol li{counter-increment:s;display:grid;grid-template-columns:1.4rem 1fr;gap:.4rem;line-height:1.65}
+.cp ol li::before{content:counter(s) ".";font-weight:800;color:var(--ink-2)}
+@media (min-width:52rem){
+  .cp{grid-template-columns:42% 1fr}
+  .cp figure{border-bottom:0;border-right:var(--bd)}
+  .cp img{height:100%;aspect-ratio:auto;min-height:15rem}
+}
+.cp-widget{margin-top:1.1rem;padding:1rem;border:2px dashed var(--ink);border-radius:var(--r-b);background:var(--paper)}
+.cp-widget h5{margin:0 0 .6rem;font-size:.88rem;color:var(--ink-2)}
+.cp-widget label{font-weight:700;display:block}
+.cp-row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:.6rem}
+.cp-row input[type=text]{width:6rem;min-height:48px;padding:.3rem .7rem;border:var(--bd);border-radius:var(--r-b);font:800 1.3rem/1 var(--sans);text-align:center;background:var(--card);color:var(--ink)}
+.cp-check{display:flex;gap:.6rem;align-items:flex-start;font-weight:700;line-height:1.5;cursor:pointer}
+.cp-check input{width:1.4rem;height:1.4rem;margin-top:.15rem;accent-color:var(--sky-deep);flex:none}
+.cp-msg{margin-top:.7rem;font-weight:700;min-height:1.6em}
+.cp-msg.bad{color:var(--price)}
+.cp-pass{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:.8rem}
+.cp-pass .code{display:inline-grid;place-items:center;min-width:8.5rem;padding:.5rem 1rem;border:3px solid var(--price);border-radius:12px;color:var(--price);font:800 2rem/1.1 var(--sans);letter-spacing:.18em;transform:rotate(-3deg);box-shadow:inset 0 0 0 3px var(--card),inset 0 0 0 4.5px var(--price)}
+@media (prefers-reduced-motion:no-preference){
+  .cp-pass .code{animation:press .35s cubic-bezier(.2,1.4,.4,1) both}
+  @keyframes press{from{transform:rotate(-3deg) scale(1.6);opacity:0}to{transform:rotate(-3deg) scale(1);opacity:1}}
+}
+.rewards{margin-top:1.25rem;padding:1.1rem 1.2rem;border:var(--bd);border-radius:var(--r-a);background:var(--sun-soft)}
+.rewards h3,.rewards h4{font:400 1.35rem/1.3 var(--hand);margin-bottom:.6rem}
+.rewards dl{display:grid;gap:.6rem}
+.rewards dl div{display:grid;grid-template-columns:3.2rem 1fr;gap:.6rem}
+.rewards dt{font-weight:800}
+.alcohol{margin-top:1.5rem;padding:.7rem 1rem;border:var(--bd);background:var(--card);font-size:.92rem;font-weight:700}
+
+/* ---------- 常見問題 ---------- */
+.faq{display:grid;gap:.6rem;max-width:50rem}
+.qa{border:var(--bd);border-radius:var(--r-b);background:var(--card)}
+.qa summary{display:grid;grid-template-columns:1fr auto;gap:.8rem;align-items:center;padding:.85rem 1.1rem;cursor:pointer;list-style:none}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary h3,.qa summary h4{font-size:1.02rem;line-height:1.5;text-wrap:balance}
+.qa summary .tag{margin-left:.5rem}
+.qa summary::after{content:"+";font:400 1.6rem/1 var(--hand);width:1.2rem;text-align:center}
+.qa[open] summary::after{content:"–"}
+.qa[open]{background:var(--paper)}
+.qa p{padding:0 1.1rem 1rem;max-width:44em}
+.faq-group{margin:2.2rem 0 .9rem;font-size:1.05rem}
+.faq-group:first-child{margin-top:0}
+.faq-group + .note{margin-bottom:1rem;max-width:44em}
+
+/* ---------- 預約詢問 ---------- */
+.form-grid{display:grid;gap:1rem}
+@media (min-width:44rem){.form-grid{grid-template-columns:1fr 1fr}.form-grid .full{grid-column:1/-1}}
+.field label{display:block;font-weight:700;margin-bottom:.3rem}
+.field input,.field select,.field textarea{width:100%;min-height:48px;padding:.5rem .8rem;border:var(--bd);border-radius:var(--r-b);background:var(--card);font:inherit;color:var(--ink)}
+.field textarea{min-height:7rem;resize:vertical;line-height:1.6}
+.field .hint{font-size:.85rem;color:var(--ink-2);margin-top:.25rem}
+.form-warn{padding:.8rem 1rem;border:2px dashed var(--ink);border-radius:var(--r-b);background:var(--sun-soft);font-weight:700;margin-bottom:1.5rem;max-width:44em}
+.form-actions{margin-top:1.5rem}
+.form-done{margin-top:1.5rem;padding:1.2rem;border:var(--bd);border-radius:var(--r-a);background:var(--mint-soft);max-width:44em}
+.form-done h3{font:400 1.5rem/1.3 var(--hand);margin-bottom:.5rem}
+.form-done dl{margin-top:.8rem;display:grid;gap:.3rem}
+.form-done dl div{display:grid;grid-template-columns:6rem 1fr;gap:.5rem}
+.form-done dt{font-weight:700}
+.inquiry-wrap{max-width:46rem}
+
+/* ---------- 頁尾 ---------- */
+.site-foot{border-top:var(--bd);padding-block:2.5rem 6.5rem;font-size:.92rem;background:var(--paper-2)}
+.site-foot .wrap{display:grid;gap:1rem;max-width:68rem}
+.site-foot h2{font:400 1.5rem/1.3 var(--hand)}
+.site-foot p{max-width:52em}
+@media (min-width:60rem){.site-foot{padding-bottom:3rem}}
+.site-foot.no-dock{padding-bottom:3rem}
+.foot-links{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem}
+
+/* ---------- 手機底部按鈕列 ---------- */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:10;display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom));background:var(--paper);border-top:var(--bd);transition:transform .2s}
+.dock[data-hide="1"]{transform:translateY(110%)}
+@media (min-width:60rem){.dock{display:none}}
+@media (prefers-reduced-motion:reduce){.dock{transition:none}}
+@media print{.dock,.site-nav,.hero-cta{display:none}}
+
+/* ---------- 入口頁：選擇預約或遊戲 ---------- */
+.home-hero{padding-block:.5rem 2.75rem}
+.home-hero h1{display:grid;gap:.5rem}
+.home-hero .h1-brand{font-size:clamp(3.2rem,16vw,5.6rem)}
+.home-ask{margin-top:1.5rem;font-weight:800;font-size:1.15rem}
+.gates{display:grid;gap:1rem;margin-top:.8rem}
+.gate{display:grid;grid-template-columns:min(36%,9rem) 1fr;border:var(--bd);border-radius:var(--r-a);background:var(--card);color:var(--ink);text-decoration:none;overflow:hidden}
+.gate-art{display:grid;place-items:center;padding:.5rem;border-right:2px dashed var(--ink)}
+.gate[data-gate="booking"] .gate-art{background:var(--sun-soft)}
+.gate[data-gate="game"] .gate-art{background:var(--mint-soft)}
+.art-gate{width:100%}
+.gate-body{display:flex;flex-direction:column;align-items:flex-start;gap:.3rem;padding:.9rem 1rem 1rem}
+.gate h2{font:400 clamp(1.5rem,6.2vw,2.3rem)/1.25 var(--hand)}
+.gate p{line-height:1.6}
+.gate-go{display:inline-flex;align-items:center;min-height:40px;margin-top:.5rem;padding:.3em 1em;border:var(--bd);border-radius:var(--r-b);font-weight:700;font-size:.95rem;line-height:1.3}
+.gate[data-gate="booking"] .gate-go{background:var(--sun)}
+.gate[data-gate="game"] .gate-go{background:var(--mint)}
+.gate:hover{background:var(--paper)}
+.gate:focus-visible{outline:3px solid var(--sky-deep);outline-offset:4px;border-radius:20px}
+@media (min-width:52rem){
+  .gates{grid-template-columns:1fr 1fr;gap:1.5rem}
+  .gate{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  .gate-art{border-right:0;border-bottom:2px dashed var(--ink);padding:1.3rem 2rem}
+  .art-gate{max-width:21rem}
+  .gate-body{padding:1.2rem 1.5rem 1.5rem}
+}
+.home-about .tables{margin-top:1.5rem}
+.home-about h3{font-size:1.1rem;margin:2rem 0 .5rem}
+.home-about p{max-width:44em}
+.home-about p + p{margin-top:.8rem}
+
+/* ---------- 預約頁：節慶活動摘要 ---------- */
+.fsums{display:grid;gap:1.25rem}
+@media (min-width:60rem){.fsums{grid-template-columns:1fr 1fr}}
+.fsum{display:flex;flex-direction:column;border:var(--bd);border-radius:var(--r-a);background:var(--card);overflow:hidden}
+.fsum figure{position:relative;border-bottom:var(--bd)}
+.fsum img{width:100%;aspect-ratio:16/9;object-fit:cover;height:auto}
+.fsum figcaption{position:absolute;right:.5rem;bottom:.5rem;padding:.1rem .5rem;border-radius:6px;background:rgba(255,255,255,.88);font-size:.72rem;font-weight:700}
+.fsum-body{flex:1;display:flex;flex-direction:column;padding:1.1rem 1.2rem 1.3rem}
+.fsum .fest-head{margin-bottom:0}
+.fsum .fest-head .art-spot{width:3.2rem}
+.fsum-cps{margin-top:1.1rem;display:grid;gap:.9rem}
+.fsum-cps li{display:grid;grid-template-columns:2.6rem 1fr;gap:.8rem;align-items:start}
+.stamp-s{width:2.6rem;height:2.6rem;font-size:1.45rem;border-width:2.5px;box-shadow:inset 0 0 0 2.5px var(--card),inset 0 0 0 3.5px var(--price)}
+.fsum-cps h4{font-size:1.05rem;line-height:1.4}
+.fsum-cps h4 small{display:block;font-size:.82rem;color:var(--ink-2);font-weight:700}
+.fsum-cps p{margin-top:.15rem;line-height:1.65}
+.fsum .rewards{margin:1.1rem 0;border-radius:var(--r-b)}
+.fsum .btn{margin-top:auto;width:100%}
+
+/* ---------- 遊戲頁：節慶關卡 ---------- */
+.game-hero{padding-block:.5rem 2.25rem}
+.game-hero h1{display:grid;gap:.5rem}
+.game-h1{font:400 clamp(3rem,15vw,5rem)/1.05 var(--hand);letter-spacing:.01em}
+.game-tabs{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:1.3rem;max-width:26rem}
+.game-tabs .btn{gap:.5rem}
+.game-tabs .art-spot{width:1.9rem;flex:none}
+.game .sec{padding-block:clamp(2.25rem,7vw,4rem)}
+.game .fest{margin-top:0;scroll-margin-top:1rem}
+.game .cp{display:flex;flex-direction:column;scroll-margin-top:.75rem}
+.game .cp figure{border-bottom:0;border-top:var(--bd)}
+.cp:target{box-shadow:0 0 0 5px var(--sun)}
+.cp-nophone{margin-top:.8rem;padding:.45rem .8rem;border:2px dashed var(--ink);border-radius:var(--r-b);background:var(--paper);font-size:.92rem;font-weight:700}
+.cp-how{margin-top:1.1rem;font-size:.88rem;color:var(--ink-2)}
+.game .cp ol{margin-top:.4rem}
+.game .cp-widget h5{font-size:1.05rem;color:var(--ink);margin-bottom:.2rem}
+@media (min-width:52rem){
+  .game .cp{display:grid;grid-template-columns:42% 1fr}
+  .game .cp figure{order:-1;border-top:0;border-right:var(--bd)}
+}
+.game-next{display:grid;gap:1rem;justify-items:start;max-width:40em}
+.game-next h2{font:400 clamp(1.6rem,6vw,2.2rem)/1.3 var(--hand)}
+
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://chhsiehncyu.github.io/dream-factory-demo/game.html#webpage",
+   "url": "https://chhsiehncyu.github.io/dream-factory-demo/game.html",
+   "name": "童夢製造所節慶關卡｜T-Hotel 萬聖節與聖誕節集章活動（提案示範頁）",
+   "description": "T-Hotel 童夢製造所的節慶關卡：萬聖節「T-Hotel の怪奇冒險記」與聖誕節「T-Hotel 聖誕夢工廠」各有 3 個關卡，地點在迎賓大廳、一樓拍拍咖啡、樂蘊附屬休憩區，集滿 3 個章可以兌換獎勵。本頁是提案示範頁，活動尚未舉辦。",
+   "inLanguage": "zh-Hant-TW"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://chhsiehncyu.github.io/dream-factory-demo/game.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "萬聖節限定活動有哪些關卡？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "萬聖節限定活動「T-Hotel の怪奇冒險記」有 3 關。第 1 關在迎賓大廳數出隱藏的小蝙蝠數量，用手機掃描立牌上的 QR Code 輸入答案取得寶箱密碼。第 2 關在一樓拍拍咖啡用蝶豆花茶與檸檬汁調出會變色的飲品，並拍一張拍立得。第 3 關在樂蘊附屬休憩區的球池找出 4 顆貼有南瓜貼紙的球，依南瓜由大到小排出數字密碼。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "萬聖節集滿章可以換什麼？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "孩子憑集滿章的任務護照到櫃檯換 1 枚代幣，轉大廳的萬聖神祕扭蛋機，扭蛋裡有萬聖小貼紙、造型橡皮擦或糖果包，抽到數字紙條另有特別獎。家長憑蓋滿章的護照可免費兌換血橙冰咖啡或微醺特調氣泡飲 1 杯。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "聖誕節限定活動有哪些關卡？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "聖誕節限定活動「T-Hotel 聖誕夢工廠」有 3 關。第 1 關在迎賓大廳換上聖誕服飾、寫許願卡並掛上聖誕樹，完成後掃描 QR Code 領取寶箱密碼。第 2 關在一樓拍拍咖啡用糖霜筆彩繪薑餅人並包裝帶回。第 3 關在樂蘊附屬休憩區拿起紅色聖誕電話按分機 1225#，聽聖誕老人的預錄語音取得寶箱密碼。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "聖誕節完成任務有什麼獎勵？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "當晚 20:00 到 21:00 之間，工作人員或聖誕老人會到客房掛上聖誕禮物襪，裡面有限定手作薑餅、小玩具與許願回信。家長憑完成的護照可在拍拍咖啡兌換香醇熱紅酒或聖誕熱拿鐵 1 杯，孩子可免費兌換棉花糖熱可可 1 杯。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "節慶集章活動誰可以參加，需要另外付費嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "建議稿，待飯店確認。建議活動期間入住的家庭與當日辦生日派對的家庭可以免費參加。聖誕節的禮物襪會送到客房，所以聖誕節活動以住客為對象。提案沒有寫明參加資格與費用。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "萬聖節與聖誕節活動在什麼時候舉辦？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "建議稿，待飯店確認。建議萬聖節活動在 10 月中旬到 10 月 31 日舉辦，聖誕節活動在 12 月 1 日到 12 月 25 日舉辦。提案沒有訂出活動日期。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head><body class="game">
+<a class="skip" href="#main">跳到主要內容</a>
+
+<aside class="demo-strip" aria-label="示範頁聲明">
+  <div class="wrap"><p><strong>提案示範頁</strong>本頁是學生提案「童夢製造所」的示範網頁。T-Hotel 是飯店的代稱，活動尚未舉辦，關卡答案與寶箱密碼是示範用的數值。</p></div>
+</aside>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="./" aria-label="童夢製造所 入口頁"><span class="wordmark-brand hand">童夢製造所</span><span class="wordmark-hotel">T-Hotel</span></a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="game-hero">
+  <div class="wrap">
+    <h1><span class="game-h1 hand">節慶關卡</span><span class="h1-sub"><span class="nb">T-Hotel 萬聖節與聖誕節的</span><span class="nb">館內集章活動</span></span></h1>
+    <p class="hero-lead">兩個節慶各有 3 個關卡，分別在迎賓大廳、一樓拍拍咖啡、樂蘊附屬休憩區。孩子每完成一關就在任務護照蓋一個章，集滿 3 個章後兌換獎勵。</p>
+    <nav class="game-tabs" aria-label="選擇節慶">
+      <a class="btn" href="#halloween"><svg class="art art-spot" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g stroke="#1E1E1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 19c-24-5-29 32-9 35 6 3 12 3 18 0 20-3 15-40-9-35Z" fill="#FCA25A"/><path d="M25 21c-7 10-7 23 0 32M39 21c7 10 7 23 0 32" fill="none"/><path d="M32 19c-1-6 2-10 8-11" fill="none"/></g><g fill="#1E1E1E"><path d="M20 32l7 1-4 6zM44 32l-7 1 4 6zM21 44c8 5 14 5 22 0l-3-1-4 3-4-3-4 3-4-3z"/></g></svg>萬聖節</a>
+      <a class="btn" href="#xmas"><svg class="art art-spot" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g stroke="#1E1E1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 8 44 24H38L50 40H42L54 54H10L22 40H14L26 24H20Z" fill="#6C9660"/><rect x="28" y="54" width="8" height="6" fill="#FCA25A"/></g><path transform="translate(32 8) scale(.55)" d="M0-10 2.9-3.1 9.5-3.1 4.2 1.2 5.9 8.1 0 4.2-5.9 8.1-4.2 1.2-9.5-3.1-2.9-3.1Z" fill="#F6D25A" stroke="#1E1E1E" stroke-width="3" stroke-linejoin="round"/><g stroke="#1E1E1E" stroke-width="1.5"><circle cx="27" cy="33" r="3" fill="#F6D25A"/><circle cx="38" cy="45" r="3" fill="#B4301E"/><circle cx="23" cy="47" r="3" fill="#FFFFFF"/></g></svg>聖誕節</a>
+    </nav>
+  </div>
+</section>
+
+<section class="sec sec-alt">
+  <div class="wrap">
+    <article class="fest" id="halloween">
+      <div class="fest-head">
+        <svg class="art art-spot" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g stroke="#1E1E1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 19c-24-5-29 32-9 35 6 3 12 3 18 0 20-3 15-40-9-35Z" fill="#FCA25A"/><path d="M25 21c-7 10-7 23 0 32M39 21c7 10 7 23 0 32" fill="none"/><path d="M32 19c-1-6 2-10 8-11" fill="none"/></g><g fill="#1E1E1E"><path d="M20 32l7 1-4 6zM44 32l-7 1 4 6zM21 44c8 5 14 5 22 0l-3-1-4 3-4-3-4 3-4-3z"/></g></svg>
+        <h2><small>萬聖節限定</small>T-Hotel の怪奇冒險記</h2>
+      </div>
+      <p>孩子帶著任務護照走 3 個關卡，每完成一關蓋一個章。</p>
+      <div class="cps">
+        <section class="cp" id="halloween-lobby">
+          <div class="cp-body">
+            <div class="cp-title">
+              <span class="stamp" aria-hidden="true">1</span>
+              <h3><small>第 1 關，迎賓大廳</small>小蝙蝠你在哪裡？</h3>
+            </div>
+            <div class="cp-widget" data-cp="halloween-lobby" data-kind="answer" data-check="5537787479973036" data-enc="9550">
+              <label for="in-halloween-lobby">大廳有幾隻隱藏的小蝙蝠？</label>
+              <div class="cp-row">
+                <input type="text" id="in-halloween-lobby" inputmode="numeric" maxlength="2" autocomplete="off" aria-describedby="msg-halloween-lobby">
+                <button class="btn btn-primary" type="button">送出答案</button>
+              </div>
+              <p class="cp-msg" id="msg-halloween-lobby" aria-live="polite"></p>
+              <div class="cp-pass" hidden><span class="code" aria-label="寶箱密碼"></span><span>寶箱密碼</span></div>
+              <noscript><p class="note">作答功能需要啟用 JavaScript。</p></noscript>
+            </div>
+            <h4 class="cp-how">這一關怎麼玩</h4>
+            <ol>
+<li><span>立牌上的謎題是「數一數大廳有幾隻隱藏的小蝙蝠？」</span></li>
+<li><span>家長用手機掃描立牌上的 QR Code，輸入數到的數字。</span></li>
+<li><span>答對後頁面顯示密碼，用密碼打開桌上的寶箱，在任務護照蓋章。</span></li>
+            </ol>
+          </div>
+          <figure>
+            <img src="halloween-lobby.jpg" alt="萬聖節第 1 關示意圖：飯店迎賓大廳擺著謎題立牌與寶箱，家長用手機掃描 QR Code，孩子在一旁看" width="1200" height="894" loading="lazy" decoding="async">
+            <figcaption>示意圖，直播實驗室 B 組以 AI 生成</figcaption>
+          </figure>
+        </section>
+        <section class="cp" id="halloween-cafe">
+          <div class="cp-body">
+            <div class="cp-title">
+              <span class="stamp" aria-hidden="true">2</span>
+              <h3><small>第 2 關，一樓拍拍咖啡</small>幽靈特調魔藥局</h3>
+            </div>
+            <p class="cp-nophone">這一關在現場完成，不用手機作答。</p>
+            <h4 class="cp-how">這一關怎麼玩</h4>
+            <ol>
+<li><span>領取蝶豆花茶包與檸檬汁。</span></li>
+<li><span>孩子照桌上圖卡的步驟泡蝶豆花水，倒入檸檬汁，看飲品從深藍色變成紫紅色。</span></li>
+<li><span>拿著自己調的魔藥，在萬聖怪奇打卡牆拍一張拍立得合照。</span></li>
+<li><span>工作人員把照片放進萬聖限定紙相框，在任務護照蓋上魔藥章。</span></li>
+            </ol>
+          </div>
+          <figure>
+            <img src="halloween-cafe.jpg" alt="萬聖節第 2 關示意圖：孩子在咖啡廳桌上把飲料倒進杯子調製會變色的飲品，牆上貼著南瓜、幽靈和蝙蝠裝飾" width="1200" height="675" loading="lazy" decoding="async">
+            <figcaption>示意圖，直播實驗室 B 組以 AI 生成</figcaption>
+          </figure>
+        </section>
+        <section class="cp" id="halloween-ballpit">
+          <div class="cp-body">
+            <div class="cp-title">
+              <span class="stamp" aria-hidden="true">3</span>
+              <h3><small>第 3 關，樂蘊附屬休憩區</small>南瓜密碼偵查中</h3>
+            </div>
+            <p class="cp-nophone">這一關在現場完成，不用手機作答。</p>
+            <h4 class="cp-how">這一關怎麼玩</h4>
+            <ol>
+<li><span>在球池裡找出 4 顆貼了南瓜貼紙的球，每顆球上有一個數字。</span></li>
+<li><span>依南瓜貼紙由大到小的順序，把數字排成密碼。</span></li>
+<li><span>用密碼打開寶箱，取出印章蓋在任務護照上。</span></li>
+            </ol>
+          </div>
+          <figure>
+            <img src="halloween-ballpit.jpg" alt="萬聖節第 3 關示意圖：休憩區的球池裡有貼著南瓜貼紙的球，孩子在球池裡找球，旁邊桌上放著寶箱和關卡立牌" width="1200" height="800" loading="lazy" decoding="async">
+            <figcaption>示意圖，直播實驗室 B 組以 AI 生成</figcaption>
+          </figure>
+        </section>
+      </div>
+      <div class="rewards">
+        <h3>集滿 3 個章的獎勵</h3>
+        <dl>
+<div><dt>孩子</dt><dd>憑集滿章的任務護照到櫃檯換 1 枚代幣，自己轉大廳的萬聖神祕扭蛋機。扭蛋裡有萬聖小貼紙、造型橡皮擦或糖果包，抽到數字紙條另有特別獎。</dd></div>
+<div><dt>家長</dt><dd>憑蓋滿章的護照免費兌換血橙冰咖啡或微醺特調氣泡飲 1 杯。</dd></div>
+        </dl>
+      </div>
+      <p class="alcohol">微醺特調氣泡飲與香醇熱紅酒含酒精，限成人兌換。禁止酒駕。飲酒過量，有害健康。</p>
+    </article>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <article class="fest" id="xmas">
+      <div class="fest-head">
+        <svg class="art art-spot" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g stroke="#1E1E1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 8 44 24H38L50 40H42L54 54H10L22 40H14L26 24H20Z" fill="#6C9660"/><rect x="28" y="54" width="8" height="6" fill="#FCA25A"/></g><path transform="translate(32 8) scale(.55)" d="M0-10 2.9-3.1 9.5-3.1 4.2 1.2 5.9 8.1 0 4.2-5.9 8.1-4.2 1.2-9.5-3.1-2.9-3.1Z" fill="#F6D25A" stroke="#1E1E1E" stroke-width="3" stroke-linejoin="round"/><g stroke="#1E1E1E" stroke-width="1.5"><circle cx="27" cy="33" r="3" fill="#F6D25A"/><circle cx="38" cy="45" r="3" fill="#B4301E"/><circle cx="23" cy="47" r="3" fill="#FFFFFF"/></g></svg>
+        <h2><small>聖誕節限定</small>T-Hotel 聖誕夢工廠</h2>
+      </div>
+      <p>孩子換上聖誕服飾，領取任務護照，完成 3 個關卡。</p>
+      <div class="cps">
+        <section class="cp" id="xmas-lobby">
+          <div class="cp-body">
+            <div class="cp-title">
+              <span class="stamp" aria-hidden="true">1</span>
+              <h3><small>第 1 關，迎賓大廳</small>聖誕老人的星光許願樹</h3>
+            </div>
+            <div class="cp-widget" data-cp="xmas-lobby" data-kind="claim" data-enc="9396">
+              <label class="cp-check"><input type="checkbox" aria-describedby="msg-xmas-lobby"><span>許願卡已經寫好，也掛上聖誕樹了</span></label>
+              <div class="cp-row"><button class="btn btn-primary" type="button">領取寶箱密碼</button></div>
+              <p class="cp-msg" id="msg-xmas-lobby" aria-live="polite"></p>
+              <div class="cp-pass" hidden><span class="code" aria-label="寶箱密碼"></span><span>寶箱密碼</span></div>
+              <noscript><p class="note">領取密碼需要啟用 JavaScript。</p></noscript>
+            </div>
+            <h4 class="cp-how">這一關怎麼玩</h4>
+            <ol>
+<li><span>孩子挑一套喜歡的聖誕主題服飾換上，領取任務護照。</span></li>
+<li><span>在許願卡上寫下或畫出今年的聖誕願望。</span></li>
+<li><span>把許願卡親手掛上大廳的聖誕樹，和聖誕樹合照。</span></li>
+<li><span>完成後掃描桌上的 QR Code 領取寶箱密碼，打開寶箱在任務護照蓋章。</span></li>
+            </ol>
+          </div>
+          <figure>
+            <img src="xmas-lobby.jpg" alt="聖誕節第 1 關示意圖：飯店大廳的大型聖誕樹旁，穿著聖誕服飾的孩子在長桌寫許願卡，旁邊有服飾衣架與關卡立牌" width="1200" height="894" loading="lazy" decoding="async">
+            <figcaption>示意圖，直播實驗室 B 組以 AI 生成</figcaption>
+          </figure>
+        </section>
+        <section class="cp" id="xmas-cafe">
+          <div class="cp-body">
+            <div class="cp-title">
+              <span class="stamp" aria-hidden="true">2</span>
+              <h3><small>第 2 關，一樓拍拍咖啡</small>薑餅人基地</h3>
+            </div>
+            <p class="cp-nophone">這一關在現場完成，不用手機作答。</p>
+            <h4 class="cp-how">這一關怎麼玩</h4>
+            <ol>
+<li><span>向工作人員領取一塊沒有裝飾的薑餅人餅乾和彩色糖霜筆。</span></li>
+<li><span>用紅、綠、白色糖霜筆和小糖果，畫出薑餅人的表情、服裝與聖誕裝飾。</span></li>
+<li><span>把完成的薑餅人放進紀念包裝袋，帶回去和家人分享。</span></li>
+<li><span>工作人員在任務護照蓋章。</span></li>
+            </ol>
+          </div>
+          <figure>
+            <img src="xmas-cafe.jpg" alt="聖誕節第 2 關示意圖：家長和孩子坐在咖啡廳長桌用糖霜筆彩繪薑餅人，戴聖誕帽的工作人員在旁協助" width="1200" height="638" loading="lazy" decoding="async">
+            <figcaption>示意圖，直播實驗室 B 組以 AI 生成</figcaption>
+          </figure>
+        </section>
+        <section class="cp" id="xmas-phone">
+          <div class="cp-body">
+            <div class="cp-title">
+              <span class="stamp" aria-hidden="true">3</span>
+              <h3><small>第 3 關，樂蘊附屬休憩區</small>北極跨海熱線 1225</h3>
+            </div>
+            <p class="cp-nophone">這一關在現場完成，不用手機作答。</p>
+            <h4 class="cp-how">這一關怎麼玩</h4>
+            <ol>
+<li><span>休憩區放著一台紅色復古聖誕電話。</span></li>
+<li><span>孩子拿起話筒，照護照上的提示按下分機 1225#，聽聖誕老人的預錄語音說出寶箱密碼。</span></li>
+<li><span>用密碼打開寶箱，取出印章蓋在任務護照上。</span></li>
+            </ol>
+          </div>
+          <figure>
+            <img src="xmas-phone.jpg" alt="聖誕節第 3 關示意圖：孩子在休憩區拿起紅色復古電話聽聖誕老人的語音，桌上有聖誕老人立牌和小燈籠" width="1200" height="800" loading="lazy" decoding="async">
+            <figcaption>示意圖，直播實驗室 B 組以 AI 生成</figcaption>
+          </figure>
+        </section>
+      </div>
+      <div class="rewards">
+        <h3>集滿 3 個章的獎勵</h3>
+        <dl>
+<div><dt>孩子</dt><dd>當晚 20:00 到 21:00 之間，工作人員或聖誕老人會到客房掛上聖誕禮物襪，裡面有限定手作薑餅、小玩具與許願回信。另可免費兌換棉花糖熱可可 1 杯。</dd></div>
+<div><dt>家長</dt><dd>憑完成的護照在拍拍咖啡兌換香醇熱紅酒或聖誕熱拿鐵 1 杯。</dd></div>
+        </dl>
+      </div>
+      <p class="alcohol">微醺特調氣泡飲與香醇熱紅酒含酒精，限成人兌換。禁止酒駕。飲酒過量，有害健康。</p>
+    </article>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>活動常見問題</h2>
+      <svg class="squiggle" viewBox="0 0 132 14" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M3 9c10-9 19 6 30 0s19-9 30 0 19 6 30 0 19-7 32-3" fill="none" stroke="#F6D25A" stroke-width="5" stroke-linecap="round"/></svg>
+    </div>
+    <div class="faq">
+      <details class="qa" open>
+        <summary><h3>萬聖節限定活動有哪些關卡？</h3></summary>
+        <p>萬聖節限定活動「T-Hotel の怪奇冒險記」有 3 關。第 1 關在迎賓大廳數出隱藏的小蝙蝠數量，用手機掃描立牌上的 QR Code 輸入答案取得寶箱密碼。第 2 關在一樓拍拍咖啡用蝶豆花茶與檸檬汁調出會變色的飲品，並拍一張拍立得。第 3 關在樂蘊附屬休憩區的球池找出 4 顆貼有南瓜貼紙的球，依南瓜由大到小排出數字密碼。</p>
+      </details>
+      <details class="qa">
+        <summary><h3>萬聖節集滿章可以換什麼？</h3></summary>
+        <p>孩子憑集滿章的任務護照到櫃檯換 1 枚代幣，轉大廳的萬聖神祕扭蛋機，扭蛋裡有萬聖小貼紙、造型橡皮擦或糖果包，抽到數字紙條另有特別獎。家長憑蓋滿章的護照可免費兌換血橙冰咖啡或微醺特調氣泡飲 1 杯。</p>
+      </details>
+      <details class="qa">
+        <summary><h3>聖誕節限定活動有哪些關卡？</h3></summary>
+        <p>聖誕節限定活動「T-Hotel 聖誕夢工廠」有 3 關。第 1 關在迎賓大廳換上聖誕服飾、寫許願卡並掛上聖誕樹，完成後掃描 QR Code 領取寶箱密碼。第 2 關在一樓拍拍咖啡用糖霜筆彩繪薑餅人並包裝帶回。第 3 關在樂蘊附屬休憩區拿起紅色聖誕電話按分機 1225#，聽聖誕老人的預錄語音取得寶箱密碼。</p>
+      </details>
+      <details class="qa">
+        <summary><h3>聖誕節完成任務有什麼獎勵？</h3></summary>
+        <p>當晚 20:00 到 21:00 之間，工作人員或聖誕老人會到客房掛上聖誕禮物襪，裡面有限定手作薑餅、小玩具與許願回信。家長憑完成的護照可在拍拍咖啡兌換香醇熱紅酒或聖誕熱拿鐵 1 杯，孩子可免費兌換棉花糖熱可可 1 杯。</p>
+      </details>
+      <details class="qa">
+        <summary><h3>節慶集章活動誰可以參加，需要另外付費嗎？<span class="tag">建議稿</span></h3></summary>
+        <p>建議稿，待飯店確認。建議活動期間入住的家庭與當日辦生日派對的家庭可以免費參加。聖誕節的禮物襪會送到客房，所以聖誕節活動以住客為對象。提案沒有寫明參加資格與費用。</p>
+      </details>
+      <details class="qa">
+        <summary><h3>萬聖節與聖誕節活動在什麼時候舉辦？<span class="tag">建議稿</span></h3></summary>
+        <p>建議稿，待飯店確認。建議萬聖節活動在 10 月中旬到 10 月 31 日舉辦，聖誕節活動在 12 月 1 日到 12 月 25 日舉辦。提案沒有訂出活動日期。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="game-next">
+      <h2>想幫孩子辦生日派對？</h2>
+      <p>童夢製造所的生日派對與主題房住宿方案在預約頁，可以看方案、試算費用、送出預約詢問。</p>
+      <a class="btn" href="booking.html">看派對與住宿方案</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot no-dock">
+  <div class="wrap">
+    <h2>關於這個頁面</h2>
+    <p>本頁是「童夢製造所」提案的示範網頁，提案由直播實驗室 B 組製作。T-Hotel 是飯店的代稱。活動尚未舉辦；標示建議稿的內容是示範頁擬的答案，需要飯店確認。</p>
+    <p>關卡示意圖由直播實驗室 B 組以 AI 生成，其餘插圖為示範頁原創。標題字型是芫荽（Iansui），依 SIL Open Font License 1.1 授權使用。</p>
+    <p>關卡的作答紀錄只存在這台裝置的瀏覽器，不會傳到任何地方。</p>
+    <p class="foot-links"><a href="./">入口頁</a><a href="backoffice.html" rel="nofollow">飯店後台示範：成效紀錄</a></p>
+  </div>
+</footer>
+
+<script>
+/* 三個頁面共用。示範用的本機紀錄只存在這台裝置的瀏覽器，不會傳到任何地方。 */
+var DF = (function () {
+  'use strict';
+  var KEY = 'dfdemo.events';
+  // 網址帶 ?nolog=1 時不記錄，檢查頁面時使用，避免把檢查的操作算進紀錄
+  var off = /[?&]nolog=1(&|$)/.test(location.search);
+  function log(kind, detail) {
+    if (off) { return; }
+    try {
+      var list = JSON.parse(localStorage.getItem(KEY) || '[]');
+      list.push({ t: new Date().toISOString(), k: kind, d: detail || {} });
+      if (list.length > 300) { list = list.slice(-300); }
+      localStorage.setItem(KEY, JSON.stringify(list));
+    } catch (err) { /* 預覽環境可能不允許儲存，略過即可 */ }
+  }
+  var ref = '', internal = false;
+  try {
+    var host = document.referrer ? new URL(document.referrer).hostname : '';
+    if (host && host === location.hostname) { internal = true; } else { ref = host; }
+  } catch (err) { ref = ''; }
+  return {
+    $: function (s, r) { return (r || document).querySelector(s); },
+    $$: function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); },
+    log: log,
+    // page：home 入口頁、booking 預約頁、game 遊戲頁
+    view: function (page) { log('view', { page: page, ref: ref, internal: internal }); }
+  };
+})();
+
+(function () {
+  'use strict';
+  var $ = DF.$, $$ = DF.$$, log = DF.log;
+
+  DF.view('game');
+
+  /* ---------- 節慶關卡 ---------- */
+  // 答案與密碼不以明文放在頁面上：答案只存雜湊值，密碼要用正確答案才能還原。
+  // 這只是示範等級的處理，正式上線時應該改由伺服器驗證。
+  function hash(str, seed) {
+    var h1 = 0xdeadbeef ^ seed, h2 = 0x41c6ce57 ^ seed;
+    for (var i = 0, ch; i < str.length; i++) {
+      ch = str.charCodeAt(i);
+      h1 = Math.imul(h1 ^ ch, 2654435761);
+      h2 = Math.imul(h2 ^ ch, 1597334677);
+    }
+    h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+    h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+    return 4294967296 * (2097151 & h2) + (h1 >>> 0);
+  }
+  function unlock(enc, key) {
+    var out = '';
+    for (var i = 0; i < enc.length; i++) {
+      out += String((parseInt(enc.charAt(i), 10) - (hash(key + ':' + i, 13) % 10) + 10) % 10);
+    }
+    return out;
+  }
+  var opened = {};
+  function cpOpen(id) { if (!opened[id]) { opened[id] = true; log('cp_open', { id: id }); } }
+  function showPass(box, code, id) {
+    var wrap = $('.cp-pass', box);
+    wrap.hidden = false;
+    $('.code', wrap).textContent = code;
+    log('cp_done', { id: id });
+  }
+
+  $$('.cp-widget').forEach(function (box) {
+    var id = box.getAttribute('data-cp');
+    var kind = box.getAttribute('data-kind');
+    var enc = box.getAttribute('data-enc');
+    var msg = $('.cp-msg', box);
+    box.addEventListener('focusin', function () { cpOpen(id); });
+    if (kind === 'answer') {
+      var input = $('input', box);
+      var go = function () {
+        var v = (input.value || '').replace(/[^0-9０-９]/g, '').replace(/[０-９]/g, function (c) { return String(c.charCodeAt(0) - 65296); });
+        cpOpen(id);
+        if (!v) { msg.className = 'cp-msg bad'; msg.textContent = '請輸入數字。'; return; }
+        if (String(hash(id + ':' + parseInt(v, 10), 7)) === box.getAttribute('data-check')) {
+          msg.className = 'cp-msg'; msg.textContent = '答對了。用下面這組密碼打開寶箱，在任務護照蓋章。';
+          showPass(box, unlock(enc, id + ':' + parseInt(v, 10)), id);
+        } else {
+          msg.className = 'cp-msg bad'; msg.textContent = '數量不對，再找找看大廳的角落和高處。';
+          log('cp_try', { id: id });
+        }
+      };
+      $('button', box).addEventListener('click', go);
+      input.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); go(); } });
+    } else {
+      $('button', box).addEventListener('click', function () {
+        cpOpen(id);
+        if (!$('input[type=checkbox]', box).checked) {
+          msg.className = 'cp-msg bad'; msg.textContent = '請先完成許願卡並掛上聖誕樹，再勾選上面的選項。'; return;
+        }
+        msg.className = 'cp-msg'; msg.textContent = '完成了。用下面這組密碼打開寶箱，在任務護照蓋章。';
+        showPass(box, unlock(enc, id), id);
+      });
+    }
+  });
+
+  // 掃描 QR Code 進入時，網址會帶著關卡代號
+  function fromHash() {
+    var id = (location.hash || '').slice(1);
+    if (id && $('.cp-widget[data-cp="' + id + '"]')) { cpOpen(id); }
+  }
+  fromHash();
+  window.addEventListener('hashchange', fromHash);
+
+})();
+
+</script>
+</body>
+</html>

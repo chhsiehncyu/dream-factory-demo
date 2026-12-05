@@ -4,17 +4,21 @@
 
 ## 檔案
 
-- `index.html`：家長頁，一頁式 landing page
+- `index.html`：入口頁，讓人選擇「預約派對與住宿」或「玩節慶關卡」
+- `booking.html`：預約頁，一頁式 landing page，內容是方案、計價、費用試算、節慶活動摘要、常見問題與預約詢問
+- `game.html`：遊戲頁，一頁式，內容是萬聖節與聖誕節的關卡、作答與寶箱密碼
 - `backoffice.html`：飯店後台示範，成效紀錄，含示範用假資料
 - 六張 `halloween-*.jpg` 與 `xmas-*.jpg`：關卡示意圖，直播實驗室 B 組以 AI 生成
 - `og.png`：分享連結時顯示的預覽圖
-- `iansui-subset.woff2`：標題字型芫荽（Iansui）的子集，依 SIL Open Font License 1.1 授權，授權全文見 `iansui-font-license.txt`。這份授權只適用於字型檔
-- 三張 `qr-*.png`：示範用 QR Code
+- `iansui-subset.woff2`：標題字型芫荽（Iansui）的子集，依 SIL Open Font License 1.1 授權，授權全文見 `iansui-font-license.txt`。這份授權只適用於字型檔。三個頁面的標題另外用到的少數幾個字，以同一字型的補充子集內嵌在頁面裡，適用同一份授權
+- 三張 `qr-*.png`：示範用 QR Code。`qr-page.png` 開啟入口頁，另外兩張直接開啟遊戲頁的第 1 關
 
 ## 說明
 
-頁面加了 noindex 標記，搜尋引擎不會收錄。正式上線時移除 `index.html` 的 `<meta name="robots" content="noindex">`，並改放在飯店官方網域。
+館內的 QR Code 直接開啟遊戲頁的關卡，對外的連結直接開啟預約頁，入口頁給沒有指定目的的人使用。舊版把方案與關卡都放在 `index.html`，舊的錨點連結（例如 `#calc`、`#halloween-lobby`）進到入口頁時會自動轉到現在的頁面。
 
-預約詢問表單不會送出資料。試算、關卡作答與表單的操作紀錄只存在使用者自己的瀏覽器。
+頁面加了 noindex 標記，搜尋引擎不會收錄。正式上線時移除三個頁面的 `<meta name="robots" content="noindex">`，並改放在飯店官方網域。
+
+預約詢問表單不會送出資料。入口頁的選擇、試算、關卡作答與表單的操作紀錄只存在使用者自己的瀏覽器。網址加上 `?nolog=1` 時不記錄。
 
 本頁程式在 AI 輔助下製作，由作者審閱後上傳。
