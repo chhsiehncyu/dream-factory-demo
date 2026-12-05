@@ -8,7 +8,7 @@
 - `backoffice.html`：飯店後台示範，成效紀錄，含示範用假資料
 - 六張 `halloween-*.jpg` 與 `xmas-*.jpg`：關卡示意圖，直播實驗室 B 組以 AI 生成
 - `og.png`：分享連結時顯示的預覽圖
-- `iansui-subset.woff2`：標題字型芫荽（Iansui）的子集，依 SIL Open Font License 1.1 授權，授權全文見 `OFL.txt`
+- `iansui-subset.woff2`：標題字型芫荽（Iansui）的子集，依 SIL Open Font License 1.1 授權，授權全文見 `iansui-font-license.txt`。這份授權只適用於字型檔
 - 三張 `qr-*.png`：示範用 QR Code
 
 ## 說明

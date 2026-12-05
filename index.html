@@ -47,6 +47,7 @@ ul,ol{padding:0;list-style:none}
 a{color:var(--sky-deep);text-underline-offset:.18em}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--sky-deep);outline-offset:3px;border-radius:6px}
 .hand{font-family:var(--hand);font-weight:400}
+.nb{display:inline-block}  /* 標題只在這些片段之間換行，不會把詞拆開 */
 .wrap{width:min(100% - 2.5rem,68rem);margin-inline:auto}
 .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.5rem 1rem;z-index:20}
 .skip:focus{left:0}
@@ -628,7 +629,7 @@ legend{padding:0;font-weight:800;font-size:1.05rem;margin-bottom:.7rem}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <h1><span class="h1-brand hand">童夢製造所</span><span class="h1-sub">T-Hotel 的親子生日派對、主題房住宿與節慶集章</span></h1>
+      <h1><span class="h1-brand hand">童夢製造所</span><span class="h1-sub"><span class="nb">T-Hotel 的親子生日派對、</span><span class="nb">主題房住宿與節慶集章</span></span></h1>
       <p class="hero-lead">童夢製造所是 T-Hotel 為 3 到 8 歲兒童家庭規劃的生日方案。每場派對 5 到 15 人、3 小時，場地佈置、拍照背板、蛋糕或茶點、桌遊與手作材料都由飯店準備，親子自己玩，家長不需要另外準備遊戲。派對 A 方案每場 $9,800，加住主題房一晚的 B 方案 $16,800 起，只做客房生日佈置的 C 方案佈置費 $1,500 起。</p>
       <dl class="ticket">
         <div><dt>適合年齡</dt><dd>3 到 8 歲</dd></div>
@@ -647,7 +648,7 @@ legend{padding:0;font-weight:800;font-size:1.05rem;margin-bottom:.7rem}
 <section class="sec sec-alt" id="plans">
   <div class="wrap">
     <div class="sec-head">
-      <h2>童夢製造所有哪三個方案？</h2>
+      <h2><span class="nb">童夢製造所有</span><span class="nb">哪三個方案？</span></h2>
       <svg class="squiggle" viewBox="0 0 132 14" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M3 9c10-9 19 6 30 0s19-9 30 0 19 6 30 0 19-7 32-3" fill="none" stroke="#F6D25A" stroke-width="5" stroke-linecap="round"/></svg>
       <p>三個方案的差別在於要不要派對場地、要不要住宿。A 方案只辦派對，B 方案是派對加上主題房住宿一晚，C 方案只做客房的生日佈置。</p>
     </div>
@@ -718,7 +719,7 @@ legend{padding:0;font-weight:800;font-size:1.05rem;margin-bottom:.7rem}
 <section class="sec" id="pricing">
   <div class="wrap">
     <div class="sec-head">
-      <h2>超過基本人數和加購項目怎麼計價？</h2>
+      <h2><span class="nb">超過基本人數和</span><span class="nb">加購項目</span><span class="nb">怎麼計價？</span></h2>
       <svg class="squiggle" viewBox="0 0 132 14" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M3 9c10-9 19 6 30 0s19-9 30 0 19 6 30 0 19-7 32-3" fill="none" stroke="#27A9EE" stroke-width="5" stroke-linecap="round"/></svg>
       <p>A 方案的基本價涵蓋 5 到 8 人，第 9 人起每人加收 $350，每場最多 15 人。加購項目的價格是區間，實際金額依內容而定。</p>
     </div>
@@ -835,7 +836,7 @@ legend{padding:0;font-weight:800;font-size:1.05rem;margin-bottom:.7rem}
   <div class="wrap room-grid">
     <div>
       <div class="sec-head">
-        <h2>童夢主題房和探索護照是什麼？</h2>
+        <h2><span class="nb">童夢主題房和</span><span class="nb">探索護照是什麼？</span></h2>
         <svg class="squiggle" viewBox="0 0 132 14" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M3 9c10-9 19 6 30 0s19-9 30 0 19 6 30 0 19-7 32-3" fill="none" stroke="#27A9EE" stroke-width="5" stroke-linecap="round"/></svg>
         <p>B 方案住的是童夢主題房。B 方案與 C 方案都會拿到童夢探索護照，孩子帶著護照到館內各定點蓋章。</p>
       </div>
@@ -852,7 +853,7 @@ legend{padding:0;font-weight:800;font-size:1.05rem;margin-bottom:.7rem}
 <section class="sec sec-alt" id="festival">
   <div class="wrap">
     <div class="sec-head">
-      <h2>萬聖節和聖誕節有什麼限定活動？</h2>
+      <h2><span class="nb">萬聖節和聖誕節</span><span class="nb">有什麼限定活動？</span></h2>
       <svg class="squiggle" viewBox="0 0 132 14" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M3 9c10-9 19 6 30 0s19-9 30 0 19 6 30 0 19-7 32-3" fill="none" stroke="#F6D25A" stroke-width="5" stroke-linecap="round"/></svg>
       <p>兩個節慶各有 3 個關卡，分別在迎賓大廳、一樓拍拍咖啡、樂蘊附屬休憩區。孩子每完成一關就在任務護照蓋一個章，集滿後兌換獎勵。</p>
     </div>
